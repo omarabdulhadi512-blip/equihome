@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{ --ink-950:#0B1228; }
+.text-brand-950{ color: var(--ink-950); }
+.ring-brand-700{ --tw-ring-color: theme(colors.brand.700); }
